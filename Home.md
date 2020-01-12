@@ -1,1 +1,27 @@
-oop###
+## 개발자의 관점
+
+## OOP
+
+### · OOP 소개
+
+### · OOP 개념
+
+## 클래스 다이어그램
+
+### · 수평
+
+### · 수직
+
+## SOLID
+
+### · OCP (Open-Closed Principle)
+
+### · SRP (Single Responsibility Principle)
+
+### · ISP (Interface Segregation Principle)
+
+### · DIP (Dependency Inversion Principle)
+
+### · LSP (Liskov substitution Principle)
+
+## Design Pattern
