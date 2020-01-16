@@ -4,7 +4,7 @@
 
 ## OOP
 
-### · OOP 소개
+### · [OOP 소개](https://github.com/nobodyjbj/Algorithm/wiki/Introduction-to-OOP)
 
 ### · OOP 개념
 
