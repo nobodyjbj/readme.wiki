@@ -1,5 +1,6 @@
-##  [개발자의 관점]()
+## 개발자의 관점
 
+### [갖춰야 할 것들](https://github.com/nobodyjbj/Algorithm/wiki/Test-Page)
 
 ## OOP
 
