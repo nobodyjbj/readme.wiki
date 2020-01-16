@@ -10,7 +10,7 @@
 
 ## Class Diagram
 
-### · 수직
+### · [수직](https://github.com/nobodyjbj/Algorithm/wiki/Class-Diagram-Vetical)
 
 ### · 수평
 
