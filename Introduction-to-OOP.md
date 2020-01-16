@@ -10,6 +10,7 @@
   - Object는 Attribute(명세), Behavior(행위)로 구성할 수 있다. 
 - Oriented는 중심이라고 표현하는 것이 좋다
 - Programming의 결과로는 소프트웨어가 나온다.
+- OOP는 개념이 먼저 등장했고 후에 특징을 정의하게 된다.
 
 #### OOP의 등장배경
 
