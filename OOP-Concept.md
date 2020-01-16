@@ -18,7 +18,7 @@
 
 * 내부의 구성을 모르게 하는 것
 * 필요한 것만 노출시키는 것
-* 얻어지느 혜택이 정보은닉이다.
+* 정보은닉 이라는 혜택을 얻을 수 있다.
 * Access Modifier (private, protected, package, public)
 
 ### Inheritance
