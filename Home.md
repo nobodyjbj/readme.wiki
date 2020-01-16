@@ -8,7 +8,7 @@
 
 ### · [OOP 개념](https://github.com/nobodyjbj/Algorithm/wiki/OOP-Concept)
 
-## 클래스 다이어그램
+## Class Diagram
 
 ### · 수직
 
