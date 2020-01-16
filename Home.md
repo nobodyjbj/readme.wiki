@@ -12,7 +12,7 @@
 
 ### · [수직](https://github.com/nobodyjbj/Algorithm/wiki/Class-Diagram-Vetical)
 
-### · 수평
+### · [수평](https://github.com/nobodyjbj/Algorithm/wiki/Class-Diagram-Horizontal)
 
 ## SOLID
 
