@@ -16,7 +16,7 @@
 
 ## SOLID
 
-### · OCP (Open-Closed Principle)
+### · [OCP (Open-Closed Principle)](https://github.com/nobodyjbj/Algorithm/wiki/OCP(Open-Close-Principle))
 
 ### · SRP (Single Responsibility Principle)
 
