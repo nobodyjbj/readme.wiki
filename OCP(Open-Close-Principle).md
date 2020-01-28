@@ -1,0 +1,1 @@
+OCP(Open-Close Principle)
