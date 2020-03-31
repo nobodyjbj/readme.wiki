@@ -1,1 +1,8 @@
-ISP (Interface Segregation Principle)
+## ISP (Interface Segregation Principle)
+
+### 인터페이스 분리 원칙
+
+* 인터페이스도 필요에 의한 관점으로 분리하라.
+* 불필요한 것을 노출시키지 말아라.(구현해야 하니까)
+* 불필요한 인터페이스를 구현하지 마라.
+* 설계관점이다.
