@@ -20,7 +20,7 @@
 
 ### · [SRP (Single Responsibility Principle)](https://github.com/nobodyjbj/Algorithm/wiki/SRP-(Single-Responsibility-Principle))
 
-### · ISP (Interface Segregation Principle)
+### · [ISP (Interface Segregation Principle)](https://github.com/nobodyjbj/Algorithm/wiki/ISP-(Interface-Segregation-Principle))
 
 ### · DIP (Dependency Inversion Principle)
 
