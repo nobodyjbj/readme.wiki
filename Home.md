@@ -18,7 +18,7 @@
 
 ### · [OCP (Open-Closed Principle)](https://github.com/nobodyjbj/Algorithm/wiki/OCP(Open-Close-Principle))
 
-### · SRP (Single Responsibility Principle)
+### · [SRP (Single Responsibility Principle)](https://github.com/nobodyjbj/Algorithm/wiki/SRP-(Single-Responsibility-Principle))
 
 ### · ISP (Interface Segregation Principle)
 
