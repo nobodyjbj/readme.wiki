@@ -24,6 +24,6 @@
 
 ### · [DIP (Dependency Inversion Principle)](https://github.com/nobodyjbj/Algorithm/wiki/DIP-(Dependency-Inversion-Principle))
 
-### · LSP (Liskov substitution Principle)
+### · [LSP (Liskov substitution Principle)](https://github.com/nobodyjbj/Algorithm/wiki/LSP-(Liskov-substitution-Principle))
 
 ## Design Pattern
