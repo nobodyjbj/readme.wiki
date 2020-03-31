@@ -22,7 +22,7 @@
 
 ### · [ISP (Interface Segregation Principle)](https://github.com/nobodyjbj/Algorithm/wiki/ISP-(Interface-Segregation-Principle))
 
-### · DIP (Dependency Inversion Principle)
+### · [DIP (Dependency Inversion Principle)](https://github.com/nobodyjbj/Algorithm/wiki/DIP-(Dependency-Inversion-Principle))
 
 ### · LSP (Liskov substitution Principle)
 
