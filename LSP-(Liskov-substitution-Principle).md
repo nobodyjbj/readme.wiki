@@ -1,0 +1,1 @@
+LSP (Liskov substitution Principle)
