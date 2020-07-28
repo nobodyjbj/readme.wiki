@@ -29,3 +29,5 @@
 ## Design Pattern
 
 ### · [Design-Pattern-Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
+
+### · [Strategy Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Strategy-Pattern)
