@@ -8,12 +8,6 @@
 
 ### · [OOP 개념](https://github.com/nobodyjbj/Algorithm/wiki/OOP-Concept)
 
-## Class Diagram
-
-### · [수직](https://github.com/nobodyjbj/Algorithm/wiki/Class-Diagram-Vetical)
-
-### · [수평](https://github.com/nobodyjbj/Algorithm/wiki/Class-Diagram-Horizontal)
-
 ## SOLID
 
 ### · [OCP (Open-Closed Principle)](https://github.com/nobodyjbj/Algorithm/wiki/OCP(Open-Close-Principle))
