@@ -27,3 +27,5 @@
 ### · [LSP (Liskov substitution Principle)](https://github.com/nobodyjbj/Algorithm/wiki/LSP-(Liskov-substitution-Principle))
 
 ## Design Pattern
+
+### · [Design-Pattern-Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
