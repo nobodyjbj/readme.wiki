@@ -28,3 +28,5 @@
 
 ### · [Observer Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Observer-Pattern)
 
+### · [Decorator Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Decorator-Pattern)
+
