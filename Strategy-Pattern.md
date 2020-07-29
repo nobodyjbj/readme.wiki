@@ -11,3 +11,7 @@
 * 구현체에 의존하는 것이 아닌 추상체에 의존하여 프로그래밍 해야 한다.
 * 상속보다 구성을 사용한다 ( 'A는 B이다.' 보다 'A에는 B가 있다.' 가 더 좋을 수 있다. )
   Composition이라고 한다.
+
+### Example Code
+
+* https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/designpattern/strategy
