@@ -9,4 +9,6 @@
 * 서로 상호작용을 하는 객체 사이에서는 가능하면 느슨하게 결합하는 디자인을 사용해야 한다.
   느슨하게 결합하는 디자인을 사용하면 변경 사항이 생겨도 무난히 처리할 수 있는 유연한 객체지향 시스템을 구축할 수 있다. 객체 사이의 상호의존성을 최소화 할수 있기 때문이다.
 
-*https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/pattern/observer
+### Example Code
+
+· [WeatherData](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/pattern/observer)
