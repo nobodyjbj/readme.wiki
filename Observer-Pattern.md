@@ -11,4 +11,4 @@
 
 ### Example Code
 
-· [WeatherData](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/pattern/observer)
+* [WeatherData](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/pattern/observer)
