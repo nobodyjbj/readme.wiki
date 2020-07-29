@@ -30,3 +30,5 @@
 
 ### · [Decorator Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Decorator-Pattern)
 
+### · [Factory Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Factory-Pattern)
+
