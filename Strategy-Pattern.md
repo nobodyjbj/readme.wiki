@@ -14,4 +14,4 @@
 
 ### Example Code
 
-* ### · [Duck Sample](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/designpattern/strategy)
+* [Duck Sample](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/designpattern/strategy)
