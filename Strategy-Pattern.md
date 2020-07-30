@@ -18,4 +18,3 @@
 
 ### Class Diagram
 
-![](https://drive.google.com/file/d/1gEF6alXaiCW_aMXGS1G-mXGeZ6W_N9eM/view?usp=sharing)
