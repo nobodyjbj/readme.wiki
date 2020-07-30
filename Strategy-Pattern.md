@@ -15,3 +15,7 @@
 ### Example Code
 
 * [Duck Sample](https://github.com/nobodyjbj/Algorithm/tree/master/Algorithm/src/main/java/org/designpattern/strategy)
+
+### Class Diagram
+
+[Duck Sample](https://drive.google.com/file/d/1gEF6alXaiCW_aMXGS1G-mXGeZ6W_N9eM/view?usp=sharing)
