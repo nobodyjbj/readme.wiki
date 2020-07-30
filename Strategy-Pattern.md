@@ -18,3 +18,4 @@
 
 ### Class Diagram
 
+![](file:///Users/sexypig/Documents/DesignPatternImage/strategy-pattern.JPG)
