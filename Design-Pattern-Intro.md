@@ -39,4 +39,4 @@
 ### When do you use the design pattern?
 * Refactoring 할 때
 * 중복이나 요구가 발생할 때 ( 모듈의 중요도가 낮을때 )
-* 모들의 중요도가 높을때
+* 모듈의 중요도가 높을때
