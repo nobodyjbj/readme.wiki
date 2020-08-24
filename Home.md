@@ -1,3 +1,5 @@
+#### ( 지속적으로 Update 중입니다. )
+
 ## 개발자의 관점
 
 ### [생각의 방법](https://github.com/nobodyjbj/Algorithm/wiki/%EC%83%9D%EA%B0%81%EC%9D%98-%EB%B0%A9%EB%B2%95)
