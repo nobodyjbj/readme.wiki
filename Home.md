@@ -38,3 +38,4 @@
 
 ### · [RestApi Intro](https://github.com/nobodyjbj/Algorithm/wiki/RestApi-Intro)
 
+### · [URI 식별자 설계](https://github.com/nobodyjbj/Algorithm/wiki/URI-%EC%8B%9D%EB%B3%84%EC%9E%90-%EC%84%A4%EA%B3%84)
