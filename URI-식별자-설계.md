@@ -10,7 +10,42 @@ REST API설계자는 URI를 만들 때부터 REST API 리소스 모델을 클라
 
 > 식별자로 할 수 있는 유일한 일은 대상을 나타내는 것이다. 역참조를 할 때가 아니라면 다른 정보를 얻기 위해서 URI의 내용을 들여다 보지 말아야 한다. - 팀 버너스리 -
 
-### URI 형태 
+### URI 형태 (규칙)
 
 `URI = scheme “ :// ” authority “ / ” path [“ ? ” query] [“ # ” fragment ]`
+
+* 슬래시 구분자(/)는 계층 관계를 나타내는데 사용한다.
+* URI 마지막 문자로 슬래스(/)를 포함하지 않는다.(마지막 /가 포함된 것과 포함되지 않은 것 두개 모두 유일한 식별자로 작용하기 때문에 명확한 표시가 필요하다.)
+* 하이픈(-)은 URI 가독성을 높이는데 사용한다.
+* 밑줄(_)은 URI에 사용하지 않는다. (밑줄과 혼동될 염려가 있다.)
+* URI 경로에는 소무자가 적합하다.(RFC3986은 URI 스키마와 호스트를 제외하고 대소문자를 구별하도록 규정하기 때문)
+* 파일 확장자는 URI에 포함시키지 않는다. (REST API는 파일을 표현하는 용도가 아니다.)
+
+### URI 권한 설계
+
+권한 규칙
+
+* API를 제공하는 도메인은 일관성 있게 사용해야 한다.
+  - http://api.example.restapi.org 와 같이 api라는 서브 도메인을 만들어야 한다.
+
+* 개발자에게 제공되는 포탈의 경우 도메인 이름은 일관성 있게 만들어야 한다.
+  - http://developer.example.restapi.org 와 같이 developer라는 이름의 서브 도메인을 만들어야 한다.
+
+### 리소스 모델링
+
+`http://api.books.restapi.org/kinds/it/restapi`
+
+이 URI 디자인은 다음과 같은 자체 리소스 주소를 가진 URI가 있다는 것을 뜻한다.
+
+http://api.books.restapi.org/kinds/it  
+http://api.books.restapi.org/kinds  
+http://api.books.restapi.org  
+
+리소스 모델링은 API의 주요 개념을 확실하게 잡는 훈련과 같다. 이 과정은 마치 관계형 데이터베이스 스키마를 정의하기 위한 데이터 모델링이나, 객체 지향 시스템에서의 클래스 모델링과 유사하다. 고민이 많이 필요한 부분이고 해당 도메인에 대한 이해도가 높으면 모델링 하는데 도움이 많이 될 것이다. 
+
+### 리소스 원형
+
+`http://api.soccer.restapi.org/leagues(컬렉션)/seattle(도큐먼트)/teams(컬렉션)/trebuchet(도큐먼트)/players(컬렉션)/mike(도큐먼트)`
+
+
 
