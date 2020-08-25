@@ -1,5 +1,7 @@
 ## RestApi Intro
 
+#### 참고 문헌 : HAND_REST_API_DESIGN_RULEBOOK
+
 ### Hello World Wide Web
 
 팀 버너스리(Tim Berners-Lee), 유럽입자물리연구소산하 '데이터 수집과제어' 그룹에 근무, WWW의 창시자
