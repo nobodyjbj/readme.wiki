@@ -81,7 +81,3 @@ REST API란 REST(제약조건)구조 스타일에 적합한 Web API를 말한다
 REST API를 제공하는 웹 서비스를 'RESTful'하다고 할 수 있다.
 
 REST API는 상호 연결된 리소스의 결합체이며, 이 리소스 집합을 일컬어 REST API 리소스 모델이라고 한다.
-
-
-### REST API 설계
-
