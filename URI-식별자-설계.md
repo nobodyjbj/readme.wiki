@@ -12,4 +12,5 @@ REST API설계자는 URI를 만들 때부터 REST API 리소스 모델을 클라
 
 ### URI 형태 
 
+`URI = scheme “ :// ” authority “ / ” path [“ ? ” query] [“ # ” fragment ]`
 
