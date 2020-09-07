@@ -81,3 +81,38 @@ http://api.soccer.restapi.org/leagues/seattle/teams/trebuchet/players
 POST /alerts/245743/resend
 `
 
+### URI 경로 디자인
+
+슬래시(/)로 구분된 각 URI 경로 부분은 다양한 형태로 설계 가능하다. 
+
+`{collection-c} / {store-s} / {document-d}`
+
+URI 경로를 디자인할 수 있는 규칙들이 있다.
+
+* 도큐먼트 이름으로는 단수 명사를 사용해야 한다.
+* 컬렉션 이름으로는 복수 명사를 사용해야 한다.
+* 스토어 이름으로는 복수 명사를 사용해야 한다.
+* 컨트롤러 이름으로는 동사나 동사구를 사용해야 한다.
+* 경로 부분 중 변하는 부분은 유일한 값으로 대체한다.
+* CRUD 기능을 나타내는 것은 URI에 사용하지 않는다.
+
+### URI Query 디자인
+
+`URI = scheme "://" authority "/" path ["?" query]["#" fragment]`
+
+URI 구성 요소인 쿼리는 유일한 리소스를 식별하는데 도움을 준다.
+
+`http://api.college.restapi.org/students/morgan/send-sms` -- ①
+`http://api.college.restapi.org/students/morgan/send-sms?text=hello` -- ②
+
+① 은 sms 문자를 보내는 컨트롤러 리소스 URI
+② 는 'hello' 라는 sms 문자를 보내는 컨트롤러 리소스 URI
+
+* URI 쿼리 부분으로 컬렉션이나 스토어를 필터링할 수 있다.  
+`
+GET /users 
+GET /users?role=admin
+`
+
+* URI 쿼리는 컬렉션이나 스토어의 결과를 페이지로 구분하여 나타내는데 사용한다.
+`GET /users?pageSize=25&pageStartIndex=50 (50페이지부터 최대 75페이지까지만)`
