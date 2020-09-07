@@ -47,5 +47,37 @@ http://api.books.restapi.org
 
 `http://api.soccer.restapi.org/leagues(컬렉션)/seattle(도큐먼트)/teams(컬렉션)/trebuchet(도큐먼트)/players(컬렉션)/mike(도큐먼트)`
 
+정확한 서버와 클라이언트의 통신을 위해서는 일관된 리소스를 설계하고 고민해야 한다.
 
+#### 도큐먼트
+
+도큐먼트 리소스는 단일 개념이다. 자식 리소스도 가질 수 있고, 다른 리소스 원형들의 기반 원형이 된다.
+
+`
+http://api.soccer.restapi.org/leagues/seattle
+http://api.soccer.restapi.org/leagues/seattle/teams/trebuchet http://api.soccer.restapi.org/leagues/seattle/teams/trebuchet/players/mike
+`
+
+#### 컬렉션
+
+컬렉션 리소스는 복수 개념이다. 서버에서 관리하는 리소스이다. 디렉터리라고 한다. 새로운 리소스를 제안해서 컬렉션에 포함 가능하다. 
+
+`http://api.soccer.restapi.org/leagues    
+http://api.soccer.restapi.org/leagues/seattle/teams
+http://api.soccer.restapi.org/leagues/seattle/teams/trebuchet/players
+`
+
+#### 스토어
+
+스토어 리소스는 클라이언트에서 관리하는 리소스 저장소다. API클라이언트가 리소스를 넣거나 빼는 것 , 지우는 것에 관여한다.
+
+`PUT /users/1234/favorites/alonso`
+
+#### 컨트롤러
+
+컨트롤러 리소스는 절차적인 개념을 모델화한 것이다. 
+
+`
+POST /alerts/245743/resend
+`
 
