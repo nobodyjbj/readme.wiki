@@ -41,3 +41,8 @@
 ### · [URI 식별자 설계](https://github.com/nobodyjbj/Algorithm/wiki/URI-%EC%8B%9D%EB%B3%84%EC%9E%90-%EC%84%A4%EA%B3%84)
 
 ### · [HTTP를 이용한 인터랙션 설계](https://github.com/nobodyjbj/Algorithm/wiki/HTTP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EC%84%A4%EA%B3%84)
+
+### · [메타데이터 디자인](https://github.com/nobodyjbj/Algorithm/wiki/%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%94%94%EC%9E%90%EC%9D%B8)
+
+
+
