@@ -46,6 +46,6 @@
 
 ## Clean Code
 
-### · [Clean Code](https://github.com/nobodyjbj/Algorithm/wiki/Clean-Code)
+### · [Clean Code Intro](https://github.com/nobodyjbj/Algorithm/wiki/Clean-Code-Intro)
 
 
