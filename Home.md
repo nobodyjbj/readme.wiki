@@ -44,6 +44,8 @@
 
 ### · [메타데이터 디자인](https://github.com/nobodyjbj/Algorithm/wiki/%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%94%94%EC%9E%90%EC%9D%B8)
 
+### · [표현 디자인](https://github.com/nobodyjbj/Algorithm/wiki/%ED%91%9C%ED%98%84-%EB%94%94%EC%9E%90%EC%9D%B8)
+
 ## Clean Code
 
 ### · [Clean Code Intro](https://github.com/nobodyjbj/Algorithm/wiki/Clean-Code-Intro)
