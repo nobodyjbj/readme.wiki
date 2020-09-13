@@ -48,8 +48,7 @@
 
 ### · [클라이언트 영역](https://github.com/nobodyjbj/Algorithm/wiki/%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-%EC%98%81%EC%97%AD)
 
-### · [마지막 생각]
-(https://github.com/nobodyjbj/Algorithm/wiki/%EB%A7%88%EC%A7%80%EB%A7%89-%EC%83%9D%EA%B0%81)
+### · [마지막 생각](https://github.com/nobodyjbj/Algorithm/wiki/%EB%A7%88%EC%A7%80%EB%A7%89-%EC%83%9D%EA%B0%81)
 
 ## Clean Code
 
