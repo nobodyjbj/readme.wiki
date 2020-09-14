@@ -54,7 +54,7 @@
 
 ### · [Clean Code Intro](https://github.com/nobodyjbj/Algorithm/wiki/Clean-Code-Intro)
 
-### · [깨끗한 코드](https://github.com/nobodyjbj/Algorithm/wiki/%EA%B9%A8%EB%81%97%ED%95%9C-%EC%BD%94%EB%93%9C)
+### · [의미 있는 이름](https://github.com/nobodyjbj/Algorithm/wiki/%EC%9D%98%EB%AF%B8%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%A6%84)
 
 
 
