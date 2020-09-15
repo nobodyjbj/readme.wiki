@@ -56,6 +56,9 @@
 
 ### · [의미 있는 이름](https://github.com/nobodyjbj/Algorithm/wiki/%EC%9D%98%EB%AF%B8%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%A6%84)
 
+### · [함수](https://github.com/nobodyjbj/Algorithm/wiki/%ED%95%A8%EC%88%98)
+
+
 
 
 
