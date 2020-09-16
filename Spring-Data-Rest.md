@@ -12,3 +12,5 @@ REST API 를 쉽게 만드는 기술
 
 ### Spring Data
 
+![booting-spring-data-rest-13-638](https://user-images.githubusercontent.com/21189169/93303163-0ab86300-f836-11ea-8adb-ce57932f2e58.jpg)
+
