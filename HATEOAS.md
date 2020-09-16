@@ -1,5 +1,7 @@
 ## HATOAS ( Hypermedia As The Engine Of Application State )
 
+#### 참고 블로그 : [REST의 영광을 향한 단계들](https://jinson.tistory.com/190)
+
 HATOAS 를 이해하기 위해서 다시 REST API 에 대해 알고가자.  
 REST API 를 내가 이해하기 쉽게 아주 간단히 이야기 하자면 '클라이언트가 어떤 형식의 데이터를 서버에 요청하면 서버에서 응답 값을 [지정된 형식](https://github.com/nobodyjbj/Algorithm/wiki/RestApi-Intro)에 맞춰서 보내주는 것이다.'라고 설명 해보겠다.  
 
