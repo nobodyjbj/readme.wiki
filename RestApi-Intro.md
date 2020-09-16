@@ -1,6 +1,7 @@
 ## RestApi Intro
 
 #### 참고 문헌 : HAND_REST_API_DESIGN_RULEBOOK
+#### 참고 블로그 : (Rest Api Glory)[https://jinson.tistory.com/190]
 
 ### Hello World Wide Web
 
