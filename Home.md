@@ -56,7 +56,7 @@
 
 ### · [의미 있는 이름 ( Naming )](https://github.com/nobodyjbj/Algorithm/wiki/%EC%9D%98%EB%AF%B8%EC%9E%88%EB%8A%94-%EC%9D%B4%EB%A6%84-(-Naming-))
 
-### · [함수 ( Function )](https://github.com/nobodyjbj/Algorithm/wiki/%ED%95%A8%EC%88%98)
+### · [함수 ( Function )](https://github.com/nobodyjbj/Algorithm/wiki/%ED%95%A8%EC%88%98-(-Function-))
 
 ### · [주석 ( Remark )](https://github.com/nobodyjbj/Algorithm/wiki/%EC%A3%BC%EC%84%9D-(-Remark-))
 
