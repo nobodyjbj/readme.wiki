@@ -6,7 +6,7 @@ REST API 를 쉽게 만드는 기술
 
 * **Repository 인터페이스 정의**만으로 **REST API** 제공
 * Query Method : 메소드 선언으로 검색 API 지원
-* Projection : 데이터 표현 방식을 다양하게 정의/표현 가능
+* [Projection](https://github.com/nobodyjbj/Algorithm/wiki/Projection) : 데이터 표현 방식을 다양하게 정의/표현 가능
 * [HATEOAS](https://github.com/nobodyjbj/Algorithm/wiki/HATEOAS) : MetaData 표현 (Model, Link, Resource)
 
 
@@ -50,3 +50,12 @@ interface BoardRepository
 * 확장이 쉽다.
 * Spring Data의 기능을 사용하는 경우 프로젝트에 바로 설정 가능하다.
 
+### 생각해야 할 점
+
+* HATEOS 를 이해하고 사용해야 한다. 쉬운 개념은 아닌 것 같다.
+* ORM 대해 이해하고 사용해야 한다.
+
+### 문제점
+
+* 
+*
