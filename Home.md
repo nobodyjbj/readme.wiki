@@ -36,7 +36,7 @@
 
 ## Spring
 
-### · [Spring Data Api](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
+### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
 
 ## RestApi
 
