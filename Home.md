@@ -50,6 +50,8 @@
 
 ### · [마지막 생각](https://github.com/nobodyjbj/Algorithm/wiki/%EB%A7%88%EC%A7%80%EB%A7%89-%EC%83%9D%EA%B0%81)
 
+### · [HATEOAS](https://github.com/nobodyjbj/Algorithm/wiki/HATEOAS)
+
 ## Clean Code
 
 ### · [Clean Code Intro](https://github.com/nobodyjbj/Algorithm/wiki/Clean-Code-Intro)
