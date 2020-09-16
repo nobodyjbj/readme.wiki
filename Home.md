@@ -34,6 +34,10 @@
 
 ### · [Factory Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Factory-Pattern)
 
+## Spring
+
+### · [Spring Data Api](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Api)
+
 ## RestApi
 
 ### · [RestApi Intro](https://github.com/nobodyjbj/Algorithm/wiki/RestApi-Intro)
