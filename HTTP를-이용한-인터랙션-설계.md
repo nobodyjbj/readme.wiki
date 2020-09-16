@@ -1,6 +1,7 @@
 ## HTTP를 이용한 인터랙션 설계
 
 #### 참고 문헌 : HAND_REST_API_DESIGN_RULEBOOK
+#### 참고 블로그 : [REST의 영광을 향한 단계들](https://jinson.tistory.com/190)
 
 ### HTTP/1.1
 
