@@ -1,7 +1,7 @@
 ## RestApi Intro
 
 #### 참고 문헌 : HAND_REST_API_DESIGN_RULEBOOK
-#### 참고 블로그 : (Rest Api Glory)[https://jinson.tistory.com/190]
+#### 참고 블로그 : [Rest Api Glory](https://jinson.tistory.com/190)
 
 ### Hello World Wide Web
 
@@ -78,7 +78,5 @@ Representational State Transfer(표현 상태 전이, REST) 라는 이름을 붙
 ### REST API
 
 REST API란 REST(제약조건)구조 스타일에 적합한 Web API를 말한다.
-
 REST API를 제공하는 웹 서비스를 'RESTful'하다고 할 수 있다.
-
 REST API는 상호 연결된 리소스의 결합체이며, 이 리소스 집합을 일컬어 REST API 리소스 모델이라고 한다.
