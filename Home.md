@@ -22,6 +22,10 @@
 
 ### · [LSP (Liskov substitution Principle)](https://github.com/nobodyjbj/Algorithm/wiki/LSP-(Liskov-substitution-Principle))
 
+## Spring
+
+### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
+
 ## Design Pattern
 
 ### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
@@ -33,10 +37,6 @@
 ### · [Decorator Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Decorator-Pattern)
 
 ### · [Factory Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Factory-Pattern)
-
-## Spring
-
-### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
 
 ## RestApi
 
