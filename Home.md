@@ -26,9 +26,7 @@
 
 ### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
 
-## JPA
-
-### · [intro](https://github.com/nobodyjbj/Algorithm/wiki/JPA)
+### · [Spring Data JPA](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-JPA)
 
 ## Design Pattern
 
