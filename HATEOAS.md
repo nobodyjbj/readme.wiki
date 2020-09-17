@@ -1,4 +1,4 @@
-## HATOAS ( Hypermedia As The Engine Of Application State )
+## HATOAS ( Hypermedia As The Engine Of Application State ) 
 
 #### 참고 블로그 : [REST의 영광을 향한 단계들](https://jinson.tistory.com/190)
 
