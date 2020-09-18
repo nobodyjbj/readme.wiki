@@ -22,6 +22,8 @@
 
 ## Spring
 
+### · [Spring Data Common](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Common)
+
 ### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
 
 ## Design Pattern
