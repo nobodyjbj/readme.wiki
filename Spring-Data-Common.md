@@ -1,1 +1,0 @@
-## Spring Data Common
