@@ -72,7 +72,7 @@
 
 ### · [객체와 자료구조](https://github.com/nobodyjbj/Algorithm/wiki/%EA%B0%9D%EC%B2%B4%EC%99%80-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 
-### · [단위테스트](https://github.com/nobodyjbj/Algorithm/wiki/%EA%B0%9D%EC%B2%B4%EC%99%80-%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
+### · [단위테스트](https://github.com/nobodyjbj/Algorithm/wiki/%EB%8B%A8%EC%9C%84%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 
 
