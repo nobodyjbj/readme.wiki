@@ -82,6 +82,3 @@
 
 ### · [클래스](https://github.com/nobodyjbj/Algorithm/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
-### · [시스템](https://github.com/nobodyjbj/Algorithm/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C)
-
-
