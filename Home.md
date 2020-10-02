@@ -32,7 +32,7 @@
 
 ## JPA
 
-### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa)
+### · [Spring Data Jpa](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa)
 
 ## Design Pattern
 
