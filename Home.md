@@ -30,6 +30,10 @@
 
 ### · [Spring Transaction](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Transaction)
 
+## JPA
+
+### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa)
+
 ## Design Pattern
 
 ### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
