@@ -57,5 +57,6 @@ interface BoardRepository
 
 ### 문제점
 
-* 
-*
+* 사용하기까지 학습해야 할 것들이 많다.
+* spring에 종속적이다.
+* service단의 존재가 애매하다.
