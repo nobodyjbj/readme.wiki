@@ -177,14 +177,6 @@ $ systemctl disable tomcat.service //비활성화
 $ systemctl status tomcat.service // 상태확인
 ```
 
-실행 상태일때 log
-
-![Web%20Server%20949dc71747e343fc81c75ec0a4106706/_2021-05-06__2.50.48.png](Web%20Server%20949dc71747e343fc81c75ec0a4106706/_2021-05-06__2.50.48.png)
-
-중지 상태일때 log
-
-![Web%20Server%20949dc71747e343fc81c75ec0a4106706/_2021-05-06__2.52.08.png](Web%20Server%20949dc71747e343fc81c75ec0a4106706/_2021-05-06__2.52.08.png)
-
 ### Tomcat 설치된 경로
 
 ```bash
