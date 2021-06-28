@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/21189169/123650643-b848b000-d865-11eb-911b-0b6d18d8dda2.png)
 
-출처 : http://www.tcpschool.com/java/java_intro_programming
+Credit: http://www.tcpschool.com/java/java_intro_programming
 
 ### JVM이란 무엇인가?
 - 자바 가상머신은 컴퓨터가 자바 프로그램을 실행할 수 있도록 도와준다.
