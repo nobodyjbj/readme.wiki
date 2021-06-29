@@ -70,11 +70,13 @@ Credit: https://www.oracle.com
 
 - JRE(Java Runtime Environment) 란?
   - 이름에서 알 수 있듯이 환경이다. 컴파일된 자바 프로그램을 실행시킬 수 있는 자바 환경을 의미한다.
+  - .class파일을 생성할 수는 없다.
+  - 하지만 이클립스에서 JRE 만 설치해도 컴파일이 되는 경우가 있는데, 이 것은 툴에서 기본적으로 컴파일을 제공하기 때문이다.
   
 - JDK(Java Development Kit) 란?
   - JDK에는 javac(컴파일러)가 존재하며 javac로 .class파일을 생성할 수 있다.
   - JDK는 Java를 사용하기 위해 필요한 모든 기능을 갖춘 SDK(Software Development Kit)이다.
-  - JRE에 있는 모든 것뿐만 javac, jdb, javadoc과 같은 도구도 있다. 즉, 프로그램을 생성하고 컴파일 할 수 있다.
+  - JRE에 있는 모든 것뿐만 아니라 javac, jdb, javadoc과 같은 도구도 있다. 즉, 프로그램을 생성하고 컴파일 할 수 있다.
 
 java9 버전부터 JRE가 출시되지 않는다. JDK만으로도 자바프로그램을 실행시키고 개발할 수 있는 환경이 제공된다.
 
