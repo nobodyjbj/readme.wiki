@@ -8,7 +8,7 @@
 - [JVM 구성 요소](#JVM-구성-요소)
 - [JDK와 JRE의 차이](#JDK와-JRE의-차이)
 
-### JVM이란 무엇인가?
+## JVM이란 무엇인가?
 
 ![image](https://user-images.githubusercontent.com/21189169/123650643-b848b000-d865-11eb-911b-0b6d18d8dda2.png)
 
@@ -19,7 +19,7 @@ Credit: http://www.tcpschool.com/java/java_intro_programming
 - 자바 가상머신이라는 것은 운영체제(OS)가 다르더라도 자바 가상머신만 설치되어 있다면, 프로그램을 추가 조건 없이 실행 가능하도록 하는 것이다.
 - 단, 자바 가상머신은 운영체제(OS)에 종속적이며 각 운영체제에 맞는 자바 가상머신을 설치해야 한다.
 
-### 컴파일 하는 방법
+## 컴파일 하는 방법
 - javac 는 jdk안에 포함되어 있다.
 - java9 버전부터는 JRE가 없어지고 JDk(Java Develpment Kit) 안에 포함된다.
 - java 다운로드 경로 -> /home/bin 으로 이동
@@ -29,20 +29,20 @@ $ >> ./javac Hello.java
 
 ```
  
-### 실행하는 방법
+## 실행하는 방법
 - java 다운로드 경로 -> /home/bin 으로 이동
 ```
 $ >> java Hello
 ```
 
-### 바이트코드란 무엇인가?
+## 바이트코드란 무엇인가?
 - 자바 바이트코드는 자바 가성머신(JVM)이 이해할 수 있는 언어로 변환된 자바 소스 코드를 의미한다.
 - 자바 바이트코드의 확장자는 .class 이다.
 - 자바 바이트코드는 자바 가상머신만 설치되어 으면, 어떤 운영체제에서라도 실행이 가능하다.
 
-### JIT 컴파일이란 무엇이며 어떻게 동작하는가?
+## JIT 컴파일이란 무엇이며 어떻게 동작하는가?
 
-### JVM 구성 요소
+## JVM 구성 요소
 
 ![image](https://user-images.githubusercontent.com/21189169/123657482-c994bb00-d86b-11eb-9892-3a53bc84c458.png)
 
@@ -71,7 +71,7 @@ Credit: JavaWorld/ IDG
 - 스택(Stack)
   - 스택은 JVM의 메모리 영역이지만 힙과는 다르게 메소드 파라미터와 같은 임시 변수를 저장하는데 사용한다.
 
-### JDK와 JRE의 차이
+## JDK와 JRE의 차이
 
 ![image](https://user-images.githubusercontent.com/21189169/123658218-796a2880-d86c-11eb-9a99-e70430c016fa.png)
 
