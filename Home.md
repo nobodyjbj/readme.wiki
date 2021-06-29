@@ -24,7 +24,7 @@
 
 ### · [JVM](https://github.com/nobodyjbj/algorithm/wiki/JVM)
 
-### · [JVM](https://github.com/nobodyjbj/algorithm/wiki/)
+### · [Variable](https://github.com/nobodyjbj/algorithm/wiki/variable)
 
 ### · [Serialize](https://github.com/nobodyjbj/Algorithm/wiki/Serialize)
 
