@@ -25,14 +25,14 @@ Credit: http://www.tcpschool.com/java/java_intro_programming
 - java 다운로드 경로 -> /home/bin 으로 이동
 - Hello.class 파일 생성
 ``` 
-$ >> ./javac Hello.java
+> ./javac Hello.java
 
 ```
  
 ## 실행하는 방법
 - java 다운로드 경로 -> /home/bin 으로 이동
 ```
-$ >> java Hello
+> java Hello
 ```
 
 ## 바이트코드란 무엇인가?
