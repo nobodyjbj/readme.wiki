@@ -30,7 +30,7 @@
 
 ## Spring
 
-### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Hateoas)
+### · [Spring Hateoas](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Hateoas)
 
 ### · [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
 
