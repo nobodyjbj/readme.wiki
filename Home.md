@@ -52,7 +52,7 @@
 
 ### · [Factory Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Factory-Pattern)
 
-## RestApi
+## Rest Api
 
 ### · [RestApi Intro](https://github.com/nobodyjbj/Algorithm/wiki/RestApi-Intro)
 
