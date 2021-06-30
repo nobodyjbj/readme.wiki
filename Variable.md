@@ -353,6 +353,8 @@ Reference Type | null
 
 #### 익명 클래스
 
+- 익명 클래스에서 var를 사용하면 편하다.
+ 
   ```
   var supply = new Supplier<String>() {
     @Override
