@@ -38,7 +38,6 @@
   ```
   - 결론은 BigInteger를 사용하자.
 
-
 ## 프리미티브 타입과 레버런스 타입
 
 - **Primitive type**
@@ -122,7 +121,85 @@
   ```
 
 ## 변수 선언 및 초기화하는 방법
-ㅁㅁ
+
+### 변수 선언
+  ```
+  Long var1; // [타입] [변수 이름];
+  ```
+
+### Java 의 변수 이름 규칙
+
+- 첫 번째 글자는 문자이거나 '',' '이어야 하고 숫자는 허용하지 않는다.
+- 첫 문자는 영어 소문자로 시작하고, 다른 단어가 붙을 경우에는 첫 문자를 대문자로 한다.
+- 문자 수(변수 이름의 길이)의 제한이 없다.
+- 예약어를 사용할 수 없다.
+
+### 예약어
+
+분류 | 예약어 
+:---|---------------------------------
+기본 데이터 타입 | boolean, byte, char, shor, int, long, float, double
+접근 지정자 | private, protected, public, package
+클래스와 관련된 것 | class, abstract, interface, extends, implements, enum
+객체와 관련된 것 | new, instanceof, this, super, null
+메소드와 관련된 것 | void, return
+제어문과 관련된 것 | if, else, switch, case, default, for, do, while, break, continue 
+논리 값 | true, false
+예외 처리와 관련된 것 | try, catch, finally, throws
+기타 | import, synchronized, transient, volatile, native, final, static, strictfp, assert
+
+### 멤버번수와 지역번수
+
+  ```
+  public class Example {
+    int var1;         // 멤버변수, 전역변수
+    double var2;      // 멤버변수, 전역변수
+    String var3 = ""; // 멤버변수, 전역변수
+
+    void test() {
+      int var1;         // 지역변수
+      double var2;      // 지역변수
+      String var3 = ""; // 지역변수
+    }
+  }
+  ```
+
+### 초기화
+
+- 명시적 초기화
+
+  ```
+  int a = 0; // [변수타입] [변수 이름] = [초기화 값];
+  ```
+
+- 생성자 초기화
+  ```
+  Example example = new Example();
+  example.var1 = 1;
+  example.var2 = '1.2';
+  example.var3 = "test";
+
+  // 매개변수를 받는 생성자가 있다면 아래의 형태로도 초기화가 가능하다.
+  Example example = new Example(1, 1.2,"test");
+  ```
+
+- 블록 초기화
+  ```
+  public class Example {
+    int var1 = 10;         
+    static int var2 = 20;
+
+    { 
+      var1 = 11; // 일반 초기화 블록
+    }
+    
+    static { 
+      var2 = 21; // 정적 초기화 블록
+    }
+  }
+  ```
+
+#### 명시적 초기화
 
 ## 변수의 스코프와 라이프타임
 
@@ -240,5 +317,58 @@ Reference Type | null
   ```
 
 ## 타입 추론과 var
-ㅁㅁ
+
+### 타입추론?
+
+- 타입추론, var 는 Java10 부터 지원한다.
+- 타입 추론은 Java 자체적으로 어떤 타입인지 예측하고, 그것을 사용하는 것을 말한다. 마치 자바스크립트 또는 파이썬같은 동적 타입 언어와 비슷한 형태이다.
+- Java8에서 타입 추론(Type Interface)은 대표적으로 제네릭에서 사용된다.
+
+### var 를 활용할만한 상황
+
+#### foreach
+
+- for(Person person : personList) 문에서 변수 선언할 때 var로 쓰면 편하다.
+  
+  ```
+  for (var person : personList) {
+      // ...
+  }
+  ```
+
+- 이렇게 작성하면 IDE 에서는 var 키워드를 Person 클래스로 인식할 수 있는 기회가 주어지게 되고, 컴파일할 때도 var 키워드를 Person 으로 변환하게 될 것이다. 타이핑이 정말 간결해진다. Object 타입으로 미리 단정지을 필요도 없다.
+
+#### 람다 (Java 11)
+
+- LTS인 자바 11은 람다 인자에도 var를 넣게 해주는데, 이게 왜 중요하냐면, 일반 람다의 경우 파라미터 어노테이션을 못 집어넣는다. 만약 어노테이션을 넣고 싶으면 따로 메소드로 빼던가, 익명 클래스로 정의해야 했었다.
+하지만 자바 8부터 람다 인자는 타입 추론의 기초였던 게, 자바 11부터는 타입 추론의 유연성을 추가했다.
+
+  ```
+  Consumer<Person> personConsumer = (@Nonnull var person) -> {
+    // @Nonnull 어노테이션에 의해 person에 널체크부터 하겠지?
+  }
+  ```
+
+- 어노테이션 프로세싱과 어노테이션의 장점만 생각해도 이건 유연성이 증대되는 효과가 있다.
+
+#### 익명 클래스
+
+  ```
+  var supply = new Supplier<String>() {
+    @Override
+    public String get() {
+        // ...
+    }
+  }
+  ```
+
+- 익명 클래스는 정의가 거대하고, 유추가 쉽다. 그리고 선언한 다음에 변수가 바뀌는 일도 없다.
+
+  ```
+  var supply = () => {
+    // ...
+  };
+  ```
+
+- 람다에서는 사용 불가능하다. 왜냐하면 람다를 등록할 인터페이스가 모호하기 때문이다. 같은 람다라도 예를 들어 Supplier<T> 클래스가 있고 Callable<T> 클래스가 있다. 물론 미묘한 차이점이라면 throws Exception 유무지만, 만약 Supplier<T> 와 같은 람다를 가진 인터페이스가 있다면, 타입을 유추할 수 없기때문에 컴파일 오류가 난다.
 
