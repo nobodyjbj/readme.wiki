@@ -47,10 +47,3 @@ links: {
   }
 }
 ```
-
-### RepresentationModel
-### EntityModel
-### CollectionModel
-### PagedModel
-### RepresentationModelAssemblr
-### WebMvcLinkBuilder
