@@ -1,7 +1,7 @@
 
 ## AWS 란?
 
-** AWS는 Amazon Web Sevices를 줄임말이다. **
+**AWS는 Amazon Web Sevices를 줄임말이다.**
 
  - 아마존닷컴이 모기업으로 책을 파는 회사로 시작했다. 회사가 발전하고 더 나아가 인터넷으로 모든 것 다 팔아보겠다는 Everything Store를 만들겠다는 것이 목표였다. 그중에 인터넷을 통해 컴퓨터 자원을 팔아보겠다는 생각으로 만들어진 것이 Amazon Web Services이다.  
  - 인터넷을 통해서 **언제 어디서든지 원하는 때에 원하는 만큼의 컴퓨터 리소스(Computing, Storege, Network 등등)를 손쉽게 사용할 수 있게 하는 서비스**이다.
