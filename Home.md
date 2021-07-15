@@ -40,6 +40,12 @@
 
 ### · [Spring Data Jpa (interface)](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa-(interface))
 
+### · [CasCade](https://github.com/nobodyjbj/Algorithm/wiki/CasCade)
+
+### · [FetchType](https://github.com/nobodyjbj/Algorithm/wiki/FetchType)
+
+### · [FetchJoin](https://github.com/nobodyjbj/Algorithm/wiki/FetchJoin)
+
 ## Design Pattern
 
 ### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
