@@ -28,6 +28,8 @@
 
 ### · [Serialize](https://github.com/nobodyjbj/Algorithm/wiki/Serialize)
 
+### · [Asynchronized](https://github.com/nobodyjbj/Algorithm/wiki/Asynchronized)
+
 ## Spring
 
 ### · [Spring Hateoas](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Hateoas)
