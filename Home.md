@@ -46,7 +46,6 @@
 
 ### · [FetchType](https://github.com/nobodyjbj/Algorithm/wiki/FetchType)
 
-### · [FetchJoin](https://github.com/nobodyjbj/Algorithm/wiki/FetchJoin)
 
 ## Design Pattern
 
