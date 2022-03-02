@@ -55,6 +55,8 @@ Credit: 인프런/ whiteship 의 [더 자바, 코드를 조작하는 다양한 �
 
 메모리
 
+- https://javapapers.com/core-java/java-jvm-run-time-data-areas/#Program_Counter_PC_Register
+
 - 힙(Heap)
   - 객체를 저장한다. 공유자원이다.
 
@@ -71,9 +73,12 @@ Credit: 인프런/ whiteship 의 [더 자바, 코드를 조작하는 다양한 �
   - 현재 어느 위치를 호출하고 있는지 가르키는 역할을 한다. -> 쓰레드 마다 현재 실행하고 있는 스택 프레임을 가리키는 포인터가 생성된다.
 
 - 네이티브 메소드 스택
-  - JNI(Java Native Interface) : 자바에서 C, C++, 어셈블리로 작성된 함수를 사용할 수 있는 방법을 제공한다.
+  
+JNI(Java Native Interface)
+  - 자바에서 C, C++, 어셈블리로 작성된 함수를 사용할 수 있는 방법을 제공한다.
   - native 키워드를 사용한 메소드 호출
   - 실제 구현된 메서드를 *네이티브 메소드 라이브러리* 라고 하고 JNI를 통해서 사용해야 한다.
+  - 더 알고싶다면, https://medium.com/@bschlining/a-simple-java-native-interface-jni-example-in-java-and-scala-68fdafe76f5f  
 
 실행엔진
 
