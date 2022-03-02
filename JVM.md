@@ -49,28 +49,52 @@ Credit: http://www.tcpschool.com/java/java_intro_programming
 
 Credit: JavaWorld/ IDG
 
-- 자바 인터프리터(interpreter)
-  - 자바 컴파일러에 의해 변환된 바이트 코드(.class)를 읽고 해석하는 역할을 한다.
+![image](https://user-images.githubusercontent.com/21189169/156366310-18bafe69-0978-4139-91c0-5e4a4690c688.png)
 
-- 클래스 로더(class loader)
-  - 확장자가 .class 클래스 파일의 위치를 찾아 그것을 JVM이 운영체제로 부터 할당받은 메모리 영역인 Runtime Data Area에 올려놓는 과정을 뜻한다. 
-  - 확장 클래스 로더(Extenstion Class Loader)는 $JAVA_HOME/jre/lib/ext 경로에 위치해 있는 자바의 확장 클래스들을 로딩하는 역할을 한다. 
-  - 시스템 클래스 로더(System Class Loader)는 $CLASSPATH에 설정된 경로를 탐색하여 그곳에 있는 클래스들을 로딩하는 역할을 한다. .class 확장자 파일을 로딩한다.
+Credit: 인프런/ whiteship 의 [더 자바, 코드를 조작하는 다양한 방법]
 
-- JIT 컴파일러(Just-In-Time compiler)
-  - 프로그램이 실행중(런타임)중에 실제 기계어로 변환해주는 컴파일러를 말한다. 동적 번역(dynamic translation)이라고도 불리는 이 기법은 프로그램의 실행속도를 높이기 위해 개발되었다.
-  - 동적 번역인 이유는 JIT컴파일러를 사용하는 JVM은 내부적으로 해당 메서드가 얼마나 자주 수행되는지 체크하고 일정 정도를 넘을때만 컴파을을 수행하기 때문이다.
-
-- 가비지 컬렉터(garbage collector)
-  - JVM에서는 GC에 의해 Unreachable 오브젝트를 우선적으로 메모리에서 제거하여 메모리 공간을 확보한다.
-  - Mark And Sweep 이라고도 한다. JVM의 Garbage Collector가 스택의 모든 변수를 스캔하면서 각가 어떤 오브젝트를 레퍼런스하고 있는지 찾는 과정이 Mark이다. 그리고 Mark되어 있지 않는 모든 오브젝트들을 힙에서 제거하는 과정이 Sweep 이다.
-  - GC는 레퍼런스 되고 있지 않는 오브젝트(grabage)를 수집하여 제거할 것 같지만, 실제로는 리퍼런스되고 있는 오브젝트를 Mark하고 그 외의 것들을 힙에서 제거하는 방식으로 동작한다. 
+메모리
 
 - 힙(Heap)
-  - 힙은 객체가 할당되는 JVM의 메모리 영역이다. JVM은 각 클래스 파일에 대한 객체를 생성한다.
+  - 객체를 저장한다. 공유자원이다.
+
+- 메서드(method)
+  - 클래스 수준의 정보(클래스 이름, 부모 클래스 이름, 메소드, 변수) 저장한다. 공유 자원이다.
 
 - 스택(Stack)
-  - 스택은 JVM의 메모리 영역이지만 힙과는 다르게 메소드 파라미터와 같은 임시 변수를 저장하는데 사용한다.
+  - 쓰레드내에서만 공유한다.
+  - 쓰레드마다 런타임 스택을 만들고, 그 안에 메소드 호출을 스택 프레임이라 부르는 블럭을 쌓는다. 쓰레드를 종료하면 런타임 스택도 사라진다.
+  - 에러로그에 메서드들이 쌓이는 것을 볼 수 있는데, 런타임 스택에 쌓인 메서드들이 보이는 것이다.
+
+- PC(Program Counter) 레지스터 
+  - 쓰레드내에서만 공유한다. 
+  - 현재 어느 위치를 호출하고 있는지 가르키는 역할을 한다. -> 쓰레드 마다 현재 실행하고 있는 스택 프레임을 가리키는 포인터가 생성된다.
+
+- 네이티브 메소드 스택
+  - JNI(Java Native Interface) : 자바에서 C, C++, 어셈블리로 작성된 함수를 사용할 수 있는 방법을 제공한다.
+  - native 키워드를 사용한 메소드 호출
+  - 실제 구현된 메서드를 *네이티브 메소드 라이브러리* 라고 하고 JNI를 통해서 사용해야 한다.
+
+실행엔진
+
+- 자바 인터프리터(interpreter)
+  - 자바 컴파일러에 의해 변환된 바이트 코드(.class)를 읽고 해석하는 역할을 한다.
+  - 바이트 코드를 한줄씩 ***한줄씩 네이티브 코드(기계어)로 바꿔서 실행*** 한다.
+
+- JIT 컴파일러(Just-In-Time compiler)
+  - 프로그램이 실행중(런타임)중에 바이트코드를 네이티프 코드(기계어)로 컴파일러를 말한다. 동적 번역(dynamic translation)이라고도 불리는 이 기법은 프로그램의 실행속도를 높이기 위해 개발되었다.
+  - 동적 번역인 이유는 JIT컴파일러를 사용하는 JVM은 내부적으로 해당 메서드가 얼마나 자주 수행되는지 체크하고 일정 정도를 넘을때만 컴파을 수행하기 때문이다.
+
+- 가비지 컬렉터(garbage collector)
+  - 더이상 참조하지 않는 객체를 모아서 정리한다.
+  - JVM에서는 GC에 의해 Unreachable 오브젝트를 우선적으로 메모리에서 제거하여 메모리 공간을 확보한다.
+  - Mark And Sweep 이라고도 한다. JVM의 가비지 컬렉터가 스택의 모든 변수를 스캔하면서 각가 어떤 오브젝트를 레퍼런스하고 있는지 찾는 과정이 Mark이다. 그리고 Mark되어 있지 않는 모든 오브젝트들을 힙에서 제거하는 과정이 Sweep 이다.
+  - GC는 레퍼런스 되고 있지 않는 오브젝트(grabage)를 수집하여 제거할 것 같지만, 실제로는 레퍼런스되고 있는 오브젝트를 Mark하고 그 외의 것들을 힙에서 제거하는 방식으로 동작한다. 
+
+클래스 로더(class loader)
+- 확장자가 .class 클래스 파일(바이트 코드)의 위치를 찾아 그것을 JVM이 운영체제로 부터 할당받은 메모리 영역인 Runtime Data Area에 올려놓는 과정을 뜻한다. 
+- 확장 클래스 로더(Extenstion Class Loader)는 $JAVA_HOME/jre/lib/ext 경로에 위치해 있는 자바의 확장 클래스들을 로딩하는 역할을 한다. 
+- 시스템 클래스 로더(System Class Loader)는 $CLASSPATH에 설정된 경로를 탐색하여 그곳에 있는 클래스들을 로딩하는 역할을 한다. .class 확장자 파일을 로딩한다.
 
 ## JDK와 JRE의 차이
 
@@ -78,15 +102,15 @@ Credit: JavaWorld/ IDG
 
 Credit: https://www.oracle.com
 
-- JRE(Java Runtime Environment) 란?
-  - 이름에서 알 수 있듯이 환경이다. 컴파일된 자바 프로그램을 실행시킬 수 있는 자바 환경을 의미한다.
-  - .class파일을 생성할 수는 없다.
-  - 하지만 이클립스에서 JRE 만 설치해도 컴파일이 되는 경우가 있는데, 이 것은 툴에서 기본적으로 컴파일을 제공하기 때문이다.
+JRE(Java Runtime Environment) 란?
+- 이름에서 알 수 있듯이 환경이다. 컴파일된 자바 프로그램을 실행시킬 수 있는 자바 환경을 의미한다.
+- .class파일을 생성할 수는 없다.
+- 하지만 이클립스에서 JRE 만 설치해도 컴파일이 되는 경우가 있는데, 이 것은 툴에서 기본적으로 컴파일을 제공하기 때문이다.
   
-- JDK(Java Development Kit) 란?
-  - JDK에는 javac(컴파일러)가 존재하며 javac로 .class파일을 생성할 수 있다.
-  - JDK는 Java를 사용하기 위해 필요한 모든 기능을 갖춘 SDK(Software Development Kit)이다.
-  - JRE에 있는 모든 것뿐만 아니라 javac, jdb, javadoc과 같은 도구도 있다. 즉, 프로그램을 생성하고 컴파일 할 수 있다.
+JDK(Java Development Kit) 란?
+- JDK에는 javac(컴파일러)가 존재하며 javac로 .class파일을 생성할 수 있다.
+- JDK는 Java를 사용하기 위해 필요한 모든 기능을 갖춘 SDK(Software Development Kit)이다.
+- JRE에 있는 모든 것뿐만 아니라 javac, jdb, javadoc과 같은 도구도 있다. 즉, 프로그램을 생성하고 컴파일 할 수 있다.
 
 java9 버전부터 JRE가 출시되지 않는다. JDK만으로도 자바프로그램을 실행시키고 개발할 수 있는 환경이 제공된다.
 
