@@ -101,6 +101,25 @@ JNI(Java Native Interface)
 - 확장 클래스 로더(Extenstion Class Loader)는 $JAVA_HOME/jre/lib/ext 경로에 위치해 있는 자바의 확장 클래스들을 로딩하는 역할을 한다. 
 - 시스템 클래스 로더(System Class Loader)는 $CLASSPATH에 설정된 경로를 탐색하여 그곳에 있는 클래스들을 로딩하는 역할을 한다. .class 확장자 파일을 로딩한다.
 
+- 과정
+  - 로딩
+    - 클래스 로더가 .class 파일을 읽고 그 내용에 따라 적절한 바이너리 데이터를 만들고 **메소드 영역**에 저장
+    - 이때 메소드 영역에 저장하는 데이터는 FQCN, 클래스, 인터페이스, 이늄, 메소드와 변수
+    - 로딩이 끝나면 해당 클래스 타입의 Class 객체를 생성하여 Heqp 영역에 저장
+  - 링크
+    - Verify, Prepare, Resolve(optional) 세 단꼐로 나눠진다.
+    - Preparation : 클래스 변수(static 변수)와 기본값에 필요한 메모리
+    - Resolve : 심볼릭 메모리 레퍼런스를 메소드 영역에 있는 실제 레퍼런스로 교체한다.
+
+  - 초기화
+    - Static 변수에 값을 할당한다. (static 블럭이 있다면 이때 실행된다.)
+  - 클래스 로더는 계층 구조로 이뤄져 있으며 기본적으로 세가지 클로스 로더가 제공된다.
+    - 부트 스트랩 클래스 로더 : JAVA_HOME/lib에 있는 코어 자바 API를 제공한다. 최상위 우선순위를 가진 클래스 로더
+    - 플랫폼 클래스 로더 : JAVA/lib/ext 폴더 또는 java.ext.dirs 시스템 변수에 해당하는 위치에 있는 클래스를 읽는다.
+    - 애플리케이션 클래스 로드 : 애플리케이션 클래스패스(애플리케이션 실행할 땐 주는 -classpath 옵션 또는 java.class.path 환경 변수의 값에 해당하는 위치_에서 클래스를 읽는다.
+    - 
+
+
 ## JDK와 JRE의 차이
 
 ![image](https://user-images.githubusercontent.com/21189169/123658218-796a2880-d86c-11eb-9a99-e70430c016fa.png)
