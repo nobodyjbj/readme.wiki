@@ -99,6 +99,10 @@
 
 ### · [클래스](https://github.com/nobodyjbj/Algorithm/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
+## Refactoring
+
+### · [Mysterius Name](https://github.com/nobodyjbj/Algorithm/wiki/Mysterius-Name)
+
 ## Server
 
 ### · [WebServerSetting](https://github.com/nobodyjbj/Algorithm/wiki/Web-Server-Setting)
