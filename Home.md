@@ -55,7 +55,7 @@
 
 #### Create
 
-##### [Singleton - 싱글톤]()
+##### [Singleton - 싱글톤](https://github.com/nobodyjbj/readme/wiki/Singleton-%E2%80%90-%EC%8B%B1%EA%B8%80%ED%86%A4)
 ##### [Factory Method - 팩토리메서드]()
 ##### [Abstract Factory - 추상팩토리]()
 ##### [Builder - 빌더]()
