@@ -99,10 +99,6 @@
 
 ### · [클래스](https://github.com/nobodyjbj/Algorithm/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
-## Build Tool
-
-### · [라이프 사이클(Lifecycle)](https://github.com/nobodyjbj/wiki/wiki/Lifecycle)
-
 ## Server
 
 ### · [WebServerSetting](https://github.com/nobodyjbj/Algorithm/wiki/Web-Server-Setting)
