@@ -53,14 +53,6 @@
 
 ### · [Design Pattern Intro](https://github.com/nobodyjbj/Algorithm/wiki/Design-Pattern-Intro)
 
-### · [Strategy Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Strategy-Pattern)
-
-### · [Observer Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Observer-Pattern)
-
-### · [Decorator Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Decorator-Pattern)
-
-### · [Factory Pattern](https://github.com/nobodyjbj/Algorithm/wiki/Factory-Pattern)
-
 ## Rest Api
 
 ### · [RestApi Intro](https://github.com/nobodyjbj/Algorithm/wiki/RestApi-Intro)
