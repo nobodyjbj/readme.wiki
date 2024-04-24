@@ -6,11 +6,11 @@
 ### Types of design patterns
 * Create
   * Instance 생성에 관한 패턴
+    * Singleton - 싱글톤
+    * Factory Method - 팩토리메서드
     * Abstract Factory - 추상팩토리
     * Builder - 빌더
-    * Factory Method - 팩토리메서드
     * Property - 프로토타입
-    * Singleton - 싱글톤
 
 * Behavior
   * 행위에 관한 패턴
@@ -38,5 +38,5 @@
 
 ### When do you use the design pattern?
 * Refactoring 할 때
-* 중복이나 요구가 발생할 때 ( 모듈의 중요도가 낮을때 )
+* 중복이나 요구가 발생할 때 (모듈의 중요도가 낮을때)
 * 모듈의 중요도가 높을때
