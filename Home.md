@@ -99,10 +99,6 @@
 
 ### · [클래스](https://github.com/nobodyjbj/Algorithm/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4)
 
-## Refactoring
-
-### · [1. Mysterius Name (이해하기 힘든 이름)](https://github.com/nobodyjbj/wiki/wiki/1.-Mysterius-Name-%5B%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%ED%9E%98%EB%93%A0-%EC%9D%B4%EB%A6%84%5D)
-
 ## Build Tool
 
 ### · [라이프 사이클(Lifecycle)](https://github.com/nobodyjbj/wiki/wiki/Lifecycle)
