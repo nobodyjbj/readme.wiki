@@ -42,7 +42,7 @@
 
 ## ClassDiagram
 
-### [ClassDiagram](https://github.com/nobodyjbj/Algorithm/wiki/ClassDiagram)
+### [ClassDiagram](https://github.com/nobodyjbj/readme/wiki/Class-Diagram)
 
 ## Design Pattern
 
