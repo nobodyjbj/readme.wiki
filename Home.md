@@ -38,16 +38,11 @@
 
 ### [Spring Transaction](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Transaction)
 
-## JPA
-
-### [Spring Data Jpa (interface)](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa-(interface))
-
 ### [영속성 컨텍스트](https://github.com/nobodyjbj/algorithm/wiki/%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8)
 
-### [CasCade](https://github.com/nobodyjbj/Algorithm/wiki/CasCade)
+## ClassDiagram
 
-### [FetchType](https://github.com/nobodyjbj/Algorithm/wiki/FetchType)
-
+### [ClassDiagram](https://github.com/nobodyjbj/Algorithm/wiki/ClassDiagram)
 
 ## Design Pattern
 
@@ -60,6 +55,14 @@
 ##### [Abstract Factory - 추상팩토리]()
 ##### [Builder - 빌더]()
 ##### [Property - 프로토타입]()
+
+## JPA
+
+### [Spring Data Jpa (interface)](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Jpa-(interface))
+
+### [CasCade](https://github.com/nobodyjbj/Algorithm/wiki/CasCade)
+
+### [FetchType](https://github.com/nobodyjbj/Algorithm/wiki/FetchType)
 
 ## Rest Api
 
