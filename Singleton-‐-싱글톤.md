@@ -6,5 +6,5 @@
 유일한 단 하나의 인스턴스를 보장하도록 하는 패턴이다.  
 그러기 위해서 인스턴스가 단 하나만 만들어 제공할 수 있어야 한다. 
 
-<img width="500" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/8f088078-b18e-480f-a8c3-79bd2ea5b941">
+<img width="300" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/8f088078-b18e-480f-a8c3-79bd2ea5b941">
 
