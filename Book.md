@@ -10,6 +10,7 @@
   - IT 인프라 구조
   - Head First Design Pattern
   - JPA 프로그래밍
+  - REST API 디자인 규칙
 
 - 읽고 있거나 읽고 싶은 책
   - 이펙티브 자바
