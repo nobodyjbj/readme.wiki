@@ -1,7 +1,6 @@
 ## RestApi Intro
 
 #### 참고 문헌 : REST API 디자인 규칙
-#### 참고 블로그 : [REST의 영광을 향한 단계들](https://jinson.tistory.com/190)
 
 ### Hello World Wide Web
 
