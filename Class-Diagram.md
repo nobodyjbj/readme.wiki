@@ -26,7 +26,8 @@
 
 ### 클래스 다이어그램의 관계 표기 방법
 
-![image](https://github.com/nobodyjbj/readme/assets/21189169/83ac429e-fe15-4de8-86b4-cf2b230ad1e5)
+![image](https://github.com/nobodyjbj/readme/assets/21189169/83ac429e-fe15-4de8-86b4-cf2b230ad1e5)  
+
 
 #### Generalization, Inheritance : 일반화, 상속관계
 
@@ -35,7 +36,8 @@
 
 <img width="459" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/0b9357d0-2840-419a-a050-92807e719279">
 
-[code]()
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/inheritance)  
+
 
 #### Realization, Implementation : 구현
 interface 를 오버라이드하여 실제 기능을 구현하는 관계를 말한다.  
@@ -43,8 +45,8 @@ interface 를 오버라이드하여 실제 기능을 구현하는 관계를 말�
 
 <img width="197" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/9644329d-7794-444b-ba64-1c96c100be7d">  
 
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/realization)  
 
-[code]()
 
 #### Dependency : 의존
 
@@ -55,7 +57,7 @@ Dependency(의존성)는 한 클래스가 다른 클래스를 사용하는 것�
 
 <img width="293" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/e61125b2-325e-4ec0-8f6e-f0a40a0a4529">
 
-[code]()
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/dependency)  
 
 
 #### Association : 연관
@@ -66,8 +68,8 @@ Association은 일반적으로 직선으로 나타내며, 양 끝에 화살표�
 
 <img width="523" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/c7998c95-573a-46d5-877e-ca84c9ecabb1">
 
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/assosiation)  
 
-[code]()
 
 #### Directed Association : 방향성이 있는 연관
 
@@ -77,9 +79,7 @@ Association은 일반적으로 직선으로 나타내며, 양 끝에 화살표�
 
 <img width="313" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/24a39197-11d1-4dec-8ac4-5da5618ba5d3">
 
-
-
-[code]()
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/directedassociation)  
 
 
 #### Aggregation : 집합
@@ -91,8 +91,8 @@ Association의 특수한 관계이다.
 
 <img width="265" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/13c849d6-f1c0-4a27-83b9-89b75c4b9024">
 
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/assosiation)  
 
-[code]()
 
 #### Composition : 합성
 
@@ -103,5 +103,4 @@ Aggregation의 한 형태로, 한 클래스가 다른 클래스의 일부를 가
 
 <img width="270" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/1589eb08-a863-4229-989d-dbc33410b631">
 
-
-[code]()
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/org/example/classdiagram/composition)
