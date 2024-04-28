@@ -10,4 +10,4 @@
 <img width="900" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/84d386f0-b474-4d93-a60f-fb5e877a4827">
 
 
-### [code] (https://github.com/nobodyjbj/readme/tree/master/src/main/java/me/nobody/designpattern/creational/factorymethod) 
+### [code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/me/nobody/designpattern/creational/factorymethod) 
