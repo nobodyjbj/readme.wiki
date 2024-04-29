@@ -40,5 +40,6 @@
 
 * [B-tree 생성하는 것을 눈으로 볼 수 있는 사이트](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
 
-* 탐색 삽입 삭제에 대한 경우들이 있다. [정리가 잘 되어 있는 사이트}(https://velog.io/@chanyoung1998/B%ED%8A%B8%EB%A6%AC)
+* 탐색 삽입 삭제에 대한 경우들이 있다.  
+  [정리가 잘 되어 있는 사이트](https://velog.io/@chanyoung1998/B%ED%8A%B8%EB%A6%AC)
 
