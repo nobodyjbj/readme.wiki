@@ -11,5 +11,6 @@
 <img width="900" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/84d386f0-b474-4d93-a60f-fb5e877a4827">
 
 ### Java&Spring에서 사용된 팩토리메서드 패턴
-* Java의 Calendar와 Java.lang의 NumberFormat 에서 SimpleFactory 패턴으로 구현되어 있는 것을 볼 수 있다.
+* Java의 Calendar와 Java.lang의 NumberFormat 에서 [SimpleFactory](https://github.com/nobodyjbj/readme/blob/master/src/main/java/me/nobody/designpattern/creational/factorymethod/SimpleFactoryPattern.java) 패턴으로 구현되어 있는 것을 볼 수 있다.
+* [Spring에서 BeanFactory](https://github.com/nobodyjbj/readme/blob/master/src/main/java/me/nobody/designpattern/creational/factorymethod/SpringBeanFactoryExample.java)가 팩토리패턴을 구현한 형태이다.
 
