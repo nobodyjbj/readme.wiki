@@ -40,8 +40,6 @@
 
 ### [Spring Transaction](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Transaction)
 
-### [영속성 컨텍스트](https://github.com/nobodyjbj/algorithm/wiki/%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8)
-
 ## ClassDiagram
 
 ### [ClassDiagram](https://github.com/nobodyjbj/readme/wiki/Class-Diagram)
