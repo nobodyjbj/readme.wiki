@@ -22,5 +22,5 @@
   * XPathFactory
   * TransFormerFactory
   * DocumentBuilderFactory
-*Spring
+* Spring
   * [FactoryBean](https://github.com/nobodyjbj/readme/blob/master/src/main/java/me/nobody/designpattern/creational/abstractfactory/FactoryBeanExample.java)
