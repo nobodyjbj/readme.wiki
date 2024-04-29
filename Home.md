@@ -52,7 +52,7 @@
 
 ##### [Singleton - 싱글톤](https://github.com/nobodyjbj/readme/wiki/Singleton-%E2%80%90-%EC%8B%B1%EA%B8%80%ED%86%A4)
 ##### [Factory Method - 팩토리메서드](https://github.com/nobodyjbj/readme/wiki/Factory-Method-%E2%80%90-%ED%8C%A9%ED%86%A0%EB%A6%AC%EB%A9%94%EC%84%9C%EB%93%9C)
-##### [Abstract Factory - 추상팩토리]()
+##### [Abstract Factory - 추상팩토리](https://github.com/nobodyjbj/readme/wiki/Abstract-Factory-%E2%80%90-%EC%B6%94%EC%83%81%ED%8C%A9%ED%86%A0%EB%A6%AC)
 ##### [Builder - 빌더]()
 ##### [Property - 프로토타입]()
 
