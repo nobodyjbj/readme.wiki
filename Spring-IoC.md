@@ -33,7 +33,49 @@ private 생성자로 객체의 생성을 막는 방법이 아니라 일반 자�
 
 #### DI(Dependency Injection: 의존성 주입)
 * IoC를 구현하는 디자인 패턴이라고 할 수 있다.
-* 
+* 의존 관계를 외부에서 결정하고 주입하는 것이 **'의존성 주입'** 이다.  
+* 클래스 모델이나 코드에는 런타임 시점의 의존관계가 드러나지 않는다.  
+그러기 위해서는 인터페이스만 의존하고 있어야 한다.  
+런타임 시점의 의존관계는 Container 나 Factory(Creator) 같은 제3의 존재가 결정한다.  
+의존관계는 사용할 오브젝트에 대한 레퍼런스를 외부에서 제공(주입)해줌으로써 만들어진다.  
+* 구현 방법  
+  * 생성자를 이용: Constructor Injection
+  ```
+    public class A {
+      private B b;
+    
+      public A(B b) {
+        this.b = b;
+      }
+    }
+  ```
+  * SetterMethod를 이용: Setter Injection
+  ```
+    public class A {
+      private B b;
+    
+      public void setB(B b) {
+        this.b = b;
+      }
+    }
+  ```
+  * 인터페이스를 이용: Interface Injection
+  ```
+    public interface BInjection {
+      void inject(B b);
+    }
+
+    public A implements BInjection {
+      private B b;
+    
+      @Override
+      public void inject(B b) {
+        this.b = b;
+      }
+    }
+  ```
+  * Spring 에서는 어노테이션을 활용하여 Constructor, Setter, Interface 주입할 수 있는 기법들이 있다.  
+    대표적으로 @Autowired, @Qualifier, @Inject, @Resource가 있고, final 키워드와 생성자를 쉽게 생성할 수 있는 @RequiredArgsConstructor 은 어노테이션으로 주입할 수 있다.
 
 #### Bean Scope
 * Singleton: Default Scope, Spring IoC Container 의 시작과 종료까지 유지되는 가장 넓은 범위를 말한다.
@@ -45,3 +87,8 @@ private 생성자로 객체의 생성을 막는 방법이 아니라 일반 자�
   * websocket: Web의 Websocket 과 동일한 생명주기를 갖는 Scope 이다.
 
 #### Component Scanning
+Spring 서버를 실행할 때 @Component 어노테이션 이 붙은 모든 클래스를 찾아서 Spring IoC 컨테이너에 객체를 저장하는 액션을 말한다. 이 때 저장된 객체를 Bean이라고 부른다.  
+Spring에서는 @Component, @Repository, @Service, @Controller, @RestController, @Configuration, @Bean등의 어노테이션을 자주 사용한다.
+실제 Scanning은 BeanFactoryPostProcessor 라는 인터페이스의 구현체인 ConfigurationClassPostProcessor에 의해 Bean 을 등록하게 된다.  
+* BeanFactoryPostProcessor는 다른 Bean들이 생성되기 이전에 실행되며, 이 Bean을 수행하여 ComponentScanning을 수행한다.
+* @ComponentScan 어노테이션을 활용하여 스캔 범위를 지정할 수도 있다.
