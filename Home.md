@@ -32,6 +32,8 @@
 
 ## Spring
 
+### [Spring IoC](https://github.com/nobodyjbj/readme/wiki/Spring-IoC)
+
 ### [Spring Hateoas](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Hateoas)
 
 ### [Spring Data Rest](https://github.com/nobodyjbj/Algorithm/wiki/Spring-Data-Rest)
