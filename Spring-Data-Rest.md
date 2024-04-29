@@ -52,7 +52,7 @@ interface BoardRepository
 
 ### 생각해야 할 점
 
-* HATEOS 를 이해하고 사용해야 한다. 쉬운 개념은 아닌 것 같다.
+* HATEOS 를 이해하고 사용해야 한다.
 * ORM 대해 이해하고 사용해야 한다.
 
 ### 문제점
