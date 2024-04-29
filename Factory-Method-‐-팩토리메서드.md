@@ -5,9 +5,10 @@
  * 확장할때 기존 코드의 변화가 없다. 클라이언트 소스에서도 인터페이스 기반으로 코드를 작성하게 되면 클라이언트 소스의 변경도 줄일 수 있다.
  * 패턴 구현에 의해 코드가 복잡해질 수 있다.
 
-### [code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/me/nobody/designpattern/creational/factorymethod) 
+### 예제코드
+[code](https://github.com/nobodyjbj/readme/tree/master/src/main/java/me/nobody/designpattern/creational/factorymethod) 
 
-### UML
+### Class Diagram
 <img width="900" alt="image" src="https://github.com/nobodyjbj/readme/assets/21189169/84d386f0-b474-4d93-a60f-fb5e877a4827">
 
 ### Java&Spring에서 사용된 팩토리메서드 패턴
