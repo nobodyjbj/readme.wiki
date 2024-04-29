@@ -35,7 +35,7 @@
   * 모든 leaf node는 같은 레벨에 있다.
   * root node는 자신이 leaf node가 되지 않는 이상 적어도 2개 이상의 자식을 갖는다.
   * root node와 leaf node를 제외한 노드들은 최대 M개부터 최소 ⌈M/2⌉개 까지의 자식을 가질 수 있다.
-  * 노드의 키는 최대 M-1개부터 최소 ⌈M/2⌉ - 1개의 키가 포함될 수 있습니다.
+  * 노드의 키는 최대 M-1개부터 최소 ⌈M/2⌉ - 1개의 키가 포함될 수 있습니다.(여기서 M은 차수를 말한다.)
   * 자식 수의 하한값을 t라고 하면, M = 2t - 1 을 만족한다.
 
 * [B-tree 생성하는 것을 눈으로 볼 수 있는 사이트](https://www.cs.usfca.edu/~galles/visualization/BTree.html)
