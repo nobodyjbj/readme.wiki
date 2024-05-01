@@ -12,6 +12,11 @@
 * 인덱스를 관리하기 위한 추가 작업이 필요하다.
 * 인덱스를 잘 못 사용할 경우(Create, Update, Delete 등) 오히려 성능 저하의 요인이 된다.
 
+### 적용
+* Primary Key
+  * Index + Unique 속성 + Not null
+* 복합키
+
 ### Index를 적용할 때 고려해야 하는 부분
 * 대규모 테이블
 * 변경(Create, Update, Delete)이 자주 생기지 않는 테이블에 적용하는 것이 좋다.
