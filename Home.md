@@ -1,3 +1,7 @@
+## PM
+
+### [정범준_포트폴리오.pdf](https://github.com/user-attachments/files/25386291/_.pdf)
+
 ## 개발자의 관점
 
 ### [생각의 방법](https://github.com/nobodyjbj/Algorithm/wiki/%EC%83%9D%EA%B0%81%EC%9D%98-%EB%B0%A9%EB%B2%95)
