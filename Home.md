@@ -1,6 +1,6 @@
 ## PM
 
-### [정범준_포트폴리오.pdf](https://github.com/user-attachments/files/25386291/_.pdf)
+### [정범준_포트폴리오.pdf](https://github.com/user-attachments/files/25386291/jbj_portfolio.pdf)
 
 ## 개발자의 관점
 
